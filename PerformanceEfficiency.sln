@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpanExamples", "SpanExamples\SpanExamples.csproj", "{53AE2F41-35BA-4EA1-B9E1-3F4C8A88B2A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChannelsSandbox1", "ChannelsSandbox1\ChannelsSandbox1.csproj", "{A3FE551E-A918-4ACD-B17C-41B1F55509D2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53AE2F41-35BA-4EA1-B9E1-3F4C8A88B2A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53AE2F41-35BA-4EA1-B9E1-3F4C8A88B2A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53AE2F41-35BA-4EA1-B9E1-3F4C8A88B2A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53AE2F41-35BA-4EA1-B9E1-3F4C8A88B2A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3FE551E-A918-4ACD-B17C-41B1F55509D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3FE551E-A918-4ACD-B17C-41B1F55509D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3FE551E-A918-4ACD-B17C-41B1F55509D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3FE551E-A918-4ACD-B17C-41B1F55509D2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
