@@ -16,3 +16,4 @@ C:\IT\Practice\PerformanceEfficiency\ChannelsSandbox1\obj\Release\net8.0\refint\
 C:\IT\Practice\PerformanceEfficiency\ChannelsSandbox1\obj\Release\net8.0\ChannelsSandbox1.pdb
 C:\IT\Practice\PerformanceEfficiency\ChannelsSandbox1\obj\Release\net8.0\ChannelsSandbox1.genruntimeconfig.cache
 C:\IT\Practice\PerformanceEfficiency\ChannelsSandbox1\obj\Release\net8.0\ref\ChannelsSandbox1.dll
+C:\IT\Practice\PerformanceEfficiency\ChannelsSandbox1\obj\Release\net8.0\ChannelsSandbox1.sourcelink.json

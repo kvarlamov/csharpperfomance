@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SpanExamples")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+930ed3bde4a3cac23399550ccf42b89798cb994f")]
 [assembly: System.Reflection.AssemblyProductAttribute("SpanExamples")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SpanExamples")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -92,3 +92,4 @@ C:\IT\Practice\PerformanceEfficiency\SpanExamples\obj\Release\net8.0\refint\Span
 C:\IT\Practice\PerformanceEfficiency\SpanExamples\obj\Release\net8.0\SpanExamples.pdb
 C:\IT\Practice\PerformanceEfficiency\SpanExamples\obj\Release\net8.0\SpanExamples.genruntimeconfig.cache
 C:\IT\Practice\PerformanceEfficiency\SpanExamples\obj\Release\net8.0\ref\SpanExamples.dll
+C:\IT\Practice\PerformanceEfficiency\SpanExamples\obj\Release\net8.0\SpanExamples.sourcelink.json
